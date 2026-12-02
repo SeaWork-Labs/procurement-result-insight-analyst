@@ -1,0 +1,18 @@
+version: "3.1.1"
+display_name: "中标洞察官｜采购结果分析"
+display_name_en: "Procurement Award Insights"
+short_description: "核验采购结果阶段与公告关联，分析供应商、采购人和金额趋势并说明证据与样本边界"
+description: "检索并分析招标采购结果，核验公告阶段、项目关联及供应商信息，形成有来源、样本边界和金额口径的结果洞察。默认近30天展示首页；趋势分析默认近6个月并披露实际样本覆盖。"
+default_prompt: "使用 $procurement-result-insight-analyst，检索、核验并分析招标采购结果；默认近30天先看首页，趋势分析默认近6个月，保留原文来源、区分候选公示和正式结果，并说明样本与金额口径。"
+examples_zh:
+  - "查一下近30天江苏的中标公告，先看首页，区分中标候选人公示和正式中标结果，并附原文链接。"
+  - "分析这批采购结果的供应商、采购人、地区和金额趋势，说明样本范围、去重方式以及无法确认的金额口径。"
+  - "核对这几个项目的中标结果是否与后续合同公告对应，列出证据、差异和待核验项。"
+examples_en:
+  - "Find award notices in Jiangsu from the past 30 days, show the first page, distinguish candidate notices from final awards, and include source links."
+  - "Analyze suppliers, buyers, regions, and amount trends in this set of results, stating sample coverage, deduplication rules, and unclear amount definitions."
+  - "Check whether these award results correspond to later contract notices and list the evidence, differences, and items requiring verification."
+interface:
+  display_name: "中标洞察官｜采购结果分析"
+  short_description: "核验采购结果阶段与公告关联，分析供应商、采购人和金额趋势并说明证据与样本边界"
+  default_prompt: "使用 $procurement-result-insight-analyst，检索、核验并分析招标采购结果；默认近30天先看首页，趋势分析默认近6个月，保留原文来源、区分候选公示和正式结果，并说明样本与金额口径。"
